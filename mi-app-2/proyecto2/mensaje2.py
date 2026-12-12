@@ -1,0 +1,1 @@
+print('impresión de mensaje 2')
